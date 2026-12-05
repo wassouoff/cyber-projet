@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - CyberSécurité</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">🛡️ CyberSécurité</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="conseils.html">Conseils</a></li>
+                <li><a href="quiz.html" class="active">Quiz</a></li>
+            </ul>
+            <button id="theme-btn" class="btn small">Changer de thème</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>🧠 Teste tes connaissances</h1>
+
+        <!-- Zone des questions -->
+        <section id="quiz-box">
+            <div class="quiz-header">
+                <span id="question-counter">Question 1/4</span>
+                <span id="score-tracker">Score : 0</span>
+            </div>
+            <h2 id="question-text">Chargement...</h2>
+            <div id="options-container" class="options-grid"></div>
+            <button id="next-btn" class="btn hidden">Question suivante</button>
+        </section>
+
+        <!-- Zone du résultat (cachée au départ) -->
+        <section id="result-box" class="hidden">
+            <h2>🎉 Quiz terminé !</h2>
+            <p id="final-score"></p>
+            <p id="result-message"></p>
+            <button id="restart-btn" class="btn">Recommencer</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projet réalisé par Wassil et Yassine - Lycée Maryse Condé, Terminale Bac Pro CIEL</p>
+        <p>Sources / Crédits : à compléter (étape 6)</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

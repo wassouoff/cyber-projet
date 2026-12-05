@@ -1,0 +1,211 @@
+/* ===== Couleurs (variables) : mode sombre par défaut ===== */
+:root {
+    --fond: #0f172a;
+    --carte: #1e293b;
+    --bordure: #334155;
+    --texte: #f8fafc;
+    --texte-doux: #94a3b8;
+    --accent: #38bdf8;
+}
+
+/* Mode clair : activé quand le body a la classe "light" */
+body.light {
+    --fond: #f1f5f9;
+    --carte: #ffffff;
+    --bordure: #cbd5e1;
+    --texte: #0f172a;
+    --texte-doux: #475569;
+    --accent: #0369a1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--fond);
+    color: var(--texte);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ===== En-tête et menu ===== */
+header {
+    background-color: var(--carte);
+    border-bottom: 1px solid var(--bordure);
+    padding: 15px 30px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--texte-doux);
+    font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent);
+}
+
+/* ===== Contenu ===== */
+.container {
+    background-color: var(--carte);
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+    color: var(--accent);
+}
+
+p {
+    margin-bottom: 25px;
+    color: var(--texte-doux);
+    line-height: 1.6;
+}
+
+/* ===== Boutons ===== */
+.btn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--fond);
+    border: 2px solid var(--accent);
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn.secondary {
+    background-color: transparent;
+    color: var(--accent);
+}
+
+.btn.small {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* ===== Page conseils ===== */
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    text-align: left;
+}
+
+.tip-card {
+    background-color: var(--fond);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid var(--bordure);
+}
+
+.tip-card h2 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.tip-card p {
+    margin-bottom: 0;
+}
+
+/* ===== Page quiz ===== */
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.option-btn {
+    background-color: var(--fond);
+    color: var(--texte);
+    border: 2px solid var(--bordure);
+    padding: 12px 15px;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.option-btn.correct {
+    background-color: #166534;
+    border-color: #22c55e;
+    color: #ffffff;
+}
+
+.option-btn.incorrect {
+    background-color: #991b1b;
+    border-color: #ef4444;
+    color: #ffffff;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ===== Pied de page ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: var(--texte-doux);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--bordure);
+}
+
+footer p {
+    margin-bottom: 5px;
+}
